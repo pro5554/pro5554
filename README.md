@@ -40,14 +40,7 @@ I am a graduate student pursuing an **MS in Entomology** at **Sylhet Agricultura
 
 ### Connect
 
+- **Email:** [prashanta.ag@student.sau.ac.bd](mailto:prashanta.ag@student.sau.ac.bd)
+- **LinkedIn:** [linkedin.com/in/prashanta10715b351](https://www.linkedin.com/in/prashanta10715b351)
 - **GitHub:** [github.com/pro5554](https://github.com/pro5554)
 - **Institution:** Sylhet Agricultural University, Sylhet, Bangladesh
-
-<!--
-Optional links you can add later in this section:
-- LinkedIn: https://linkedin.com/in/your-handle
-- Google Scholar: https://scholar.google.com/citations?user=your-id
-- ORCID: https://orcid.org/0000-0000-0000-0000
-- ResearchGate: https://www.researchgate.net/profile/your-name
-- Email: mailto:your.email@example.com
--->
